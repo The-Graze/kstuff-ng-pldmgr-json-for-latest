@@ -1,0 +1,15 @@
+{
+  "name": "kstuff-ng",
+  "payloads": [
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/latest/download/kstuff.elf",
+      "category": "Utilities & Tools",
+      "author": "EchoStretch/Drakmor",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "details_url": "https://github.com/EchoStretch/kstuff-ng#readme"
+    }
+  ]
+}
